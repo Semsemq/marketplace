@@ -9,8 +9,8 @@
   "devDependencies": {
     "@babel/eslint-parser": "^7.26.10",
     "@babel/preset-react": "^7.26.3",
-    "@readme/eslint-config": "^14.6.0",
-    "eslint": "^8.57.1",
+    "@readme/eslint-config": "^15.0.10",
+    "eslint": "^10.17.0",
     "prettier": "^3.5.3",
     "vitest": "^3.0.9"
   },
